@@ -2,7 +2,7 @@
 
 ![alt text](https://www.daulathussain.com/wp-content/uploads/2025/11/Build-Deploy-Blockchain-AI-DApp-LLM-Next.js-Web3-On-Chain-Tools-Full-Blockchain-LLM-Project-Beginner-to-Advanced.jpg)
 
-- [Final Source Code]()
+- [Final Source Code](https://www.theblockchaincoders.com/sourceCode/build-and-deploy-blockchain-ai-dapp-or-llm-+-next.js-+-web3-on-chain-tools-or-full-blockchain-llm-project)
 
 #### Setup Video
 
